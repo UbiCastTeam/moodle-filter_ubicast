@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Atto text editor integration version file.
+ * Version file for "filter_ubicast".
  *
  * @package    filter_ubicast
  * @copyright  2021 UbiCast {@link https://www.ubicast.eu}
@@ -25,11 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = 2025112600;
+$plugin->version = 2026102600;
 $plugin->requires = 2024100700; // Moodle 4.5.
 $plugin->component = 'filter_ubicast';
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = '3.5';
+$plugin->release = '3.6';
 $plugin->dependencies = [
     'mod_ubicast'  => 2024111900, // To have mod_ubicast/media_selector.js use input[name=mediaimg].
     'tiny_ubicast'  => 2025043000, // To handle the rendering of inserted content.

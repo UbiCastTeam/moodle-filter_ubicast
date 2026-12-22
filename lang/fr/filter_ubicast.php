@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['filtername'] = 'Filtre ad-hoc pour le plugin UbiCast Atto';
+$string['filtername'] = 'Filtre pour les contenus UbiCast des zones de texte';
 $string['createplaylists'] = 'Créer des listes de lecture';
 $string['createplaylists_desc'] = 'Si activé, lorsque plusieurs médias sont embarqués les uns à la suite des autres dans le même texte, une liste de lecture sera affichée pour présenter les médias. <br/>Si du contenu est présent entre les médias, aucune liste de lecture ne sera affichée.';
 $string['defaultapitimeoutsecs'] = 'Délai d\'attente maximal de l\'API [s]';

@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['filtername'] = 'Ad-hoc filter for UbiCast Atto plugin';
+$string['filtername'] = 'Filter for UbiCast content of text areas';
 $string['createplaylists'] = 'Create playlists';
 $string['createplaylists_desc'] = 'If enabled, whenever multiple media are embedded one after another, a playlist will be displayed. <br/>If some content is present between media, no playlist will be displayed.';
 $string['defaultapitimeoutsecs'] = 'API default timeout [s]';
